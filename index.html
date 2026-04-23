@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspadito de la suerte</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <!--title-->
+        <div class="cinema-border">
+            <h1 class="title">Raspadito de la suerte</h1>
+        </div>
+        <!--subtitle-->
+        <h4 class="subtitle">Gana fabulosos premios al instante</h4>
+        <!-- Scratch Cards Area -->
+        <div class="scratch-cards" id="scratchCards">
+            <span class="rasca-label">Raspa las figuras totalmente</span>
+            <div class="scratch-card-wrapper">
+                <div class="diamond-container">
+                    <div class="diamond" id="diamond0">
+                        <img class="prize-img" id="prizeImg0" src="" alt="Premio">
+                        <canvas class="scratch-canvas" id="canvas0"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="scratch-card-wrapper">
+                <div class="diamond-container">
+                    <div class="diamond" id="diamond1">
+                        <img class="prize-img" id="prizeImg1" src="" alt="Premio">
+                        <canvas class="scratch-canvas" id="canvas1"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="scratch-card-wrapper">
+                <div class="diamond-container">
+                    <div class="diamond" id="diamond2">
+                        <img class="prize-img" id="prizeImg2" src="" alt="Premio">
+                        <canvas class="scratch-canvas" id="canvas2"></canvas>
+                    </div>
+                </div>
+            </div>
+            <!--instructions-->
+            <p class="instructions">Descubre 3 figuras iguales para ganar</p>
+        </div>
+        <!-- Marquee -->
+        <div class="marquee">
+            <ul class="marquee-list">
+                <li class="marquee-item">
+                    <div class="marquee-logo"></div>
+                </li>
+                <li class="marquee-item">
+                    <p class="marquee-title">NutriCosmetica Heve</p>
+                </li>
+                <li class="marquee-item">
+                    <p class="marquee-sub">Distribuidor Independiente</p>
+                </li>
+                <li class="marquee-item">
+                    <p class="marquee-terms">Sujeto a terminos y condiciones, limitado a existencias</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="gradients-container">
+        <div class="bubble1"></div>
+        <div class="bubble2"></div>
+        <div class="bubble3"></div>
+        <div class="bubble4"></div>
+        <div class="bubble5"></div>
+    </div>
+    <div class="bg-logo">
+        <div class="logo-NH"></div>
+    </div>
+    <!-- Result Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content" id="modalContent">
+            <div class="modal-icon" id="modalIcon"></div>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <p class="modal-message" id="modalMessage"></p>
+            <div class="modal-prize-name" id="modalPrizeName" style="display:none;"></div>
+            <div class="modal-prize" id="modalPrize"></div>
+            <div class="modal-buttons">
+                <button class="modal-btn close-btn" id="closeModalBtn">Cerrar</button>
+                <button class="modal-btn claim-btn" id="claimBtn" style="display:none;">
+                    Reclama tu premio
+                </button>
+                <button class="modal-btn again-btn" id="againBtn" style="display:none;">
+                    Volver a jugar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Audio Toggle Button -->
+    <button class="audio-toggle" id="audioToggle" title="Activar/Desactivar música">
+        🔊
+    </button>
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
